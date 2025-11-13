@@ -1,0 +1,16 @@
+[{
+  "_id": {
+    "$oid": "6915cd062aefadbd11a59b1d"
+  },
+  "PatientName": "Debbie",
+  "PatientSurname": "Theart",
+  "DateOfBirth": "1980-03-17"
+},
+{
+  "_id": {
+    "$oid": "6915cd162aefadbd11a59b1f"
+  },
+  "PatientName": "Thomas",
+  "PatientSurname": "Duncan",
+  "DateOfBirth": "1976-08-12"
+}]
